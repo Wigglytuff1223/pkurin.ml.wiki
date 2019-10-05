@@ -4,9 +4,9 @@ Simply, this is a place to submit and view meme sets. If you don't know what thi
 Meme of the day
 3000 IQ Ferrothorn
 
-Description	hard m
+Description 	hard m
 Date added	Fri May 11 2018
-Format	gen7ou
+Format	gen 7 ou
 3000 IQ Ferrothorn (Bastiodon) @ Figy Berry
 Ability: Sturdy
 EVs: 252 HP / 4 Def / 252 SpD
